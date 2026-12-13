@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.tomomed.controller.MainController" spacing="10" stylesheets="@estilos.css">
+ <padding><Insets topRightBottomLeft="16"/></padding>
+ <Label text="Laboratorio Clínico Tomo Med" styleClass="titulo"/>
+ <HBox spacing="8"><TextField fx:id="txtBuscar" promptText="Buscar por código, RUT o nombre" prefWidth="300"/><ComboBox fx:id="cbFiltro"/></HBox>
+ <TableView fx:id="tabla" VBox.vgrow="ALWAYS"><columns>
+  <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+  <TableColumn fx:id="colTipo" text="Tipo" prefWidth="110"/>
+  <TableColumn fx:id="colPaciente" text="Paciente" prefWidth="360"/>
+  <TableColumn fx:id="colEstado" text="Estado" prefWidth="160"/>
+  <TableColumn fx:id="colValor" text="Costo estimado" prefWidth="150"/>
+ </columns></TableView>
+ <HBox spacing="8"><Button text="Nueva muestra" onAction="#onNueva"/><Button text="Editar" onAction="#onEditar"/><Button text="Eliminar" onAction="#onEliminar"/></HBox>
+ <Label fx:id="lblIndicadores" styleClass="indicadores"/>
+ <Label fx:id="lblMensaje" wrapText="true"/>
+</VBox>

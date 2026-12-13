@@ -1,0 +1,10 @@
+.root { -fx-background-color: #f3f9fa; -fx-font-size: 13px; }
+.titulo { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0b6e78; }
+.indicadores { -fx-font-weight: bold; }
+.error { -fx-text-fill: #a11d1d; }
+.button { -fx-background-color: #0b6e78; -fx-text-fill: white; }
+.table-row-cell.estado-recepcionada { -fx-background-color: #fff4cc; }
+.table-row-cell.estado-en_analisis { -fx-background-color: #d9ebff; }
+.table-row-cell.estado-validada { -fx-background-color: #dcf3df; }
+.table-row-cell.estado-entregada { -fx-background-color: #e4e4e4; }
+.table-row-cell:selected { -fx-background-color: #7fc4cc; }

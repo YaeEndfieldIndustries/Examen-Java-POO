@@ -1,0 +1,4 @@
+1. Ejecutar scripts/tomomed_mysql.sql en MySQL 8.
+2. Poner su clave en conexion/ConexionBD.java.
+3. Ejecutar: mvn javafx:run  (o la clase Launcher).
+4. En servicio/ReglasNegocio.java dejar en true solo la regla sorteada.

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.tomomed.controller.FormController" spacing="10" stylesheets="@estilos.css">
+ <padding><Insets topRightBottomLeft="16"/></padding>
+ <GridPane hgap="10" vgap="6">
+  <Label text="Tipo" GridPane.rowIndex="0"/><ComboBox fx:id="cbTipo" prefWidth="260" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+  <Label text="Código" GridPane.rowIndex="1"/><TextField fx:id="txtCodigo" prefWidth="260" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+  <Label text="Fecha de toma" GridPane.rowIndex="2"/><DatePicker fx:id="dpFecha" prefWidth="260" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+  <Label text="Centro" GridPane.rowIndex="3"/><ComboBox fx:id="cbCentro" prefWidth="260" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+  <Label text="Previsión" GridPane.rowIndex="4"/><ComboBox fx:id="cbPrevision" prefWidth="260" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+  <Label text="En ayuno" GridPane.rowIndex="5"/><CheckBox fx:id="chkAyuno" prefWidth="260" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+  <Label text="Estado" GridPane.rowIndex="6"/><ComboBox fx:id="cbEstado" prefWidth="260" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+  <Label text="Volumen (ml)" GridPane.rowIndex="7"/><TextField fx:id="txtVolumen" prefWidth="260" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+  <Label text="Tubo (sangre)" GridPane.rowIndex="8"/><ComboBox fx:id="cbTubo" prefWidth="260" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+  <Label text="Recolección (orina)" GridPane.rowIndex="9"/><ComboBox fx:id="cbRecoleccion" prefWidth="260" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+  <Label text="Hisopado (molecular)" GridPane.rowIndex="10"/><ComboBox fx:id="cbHisopado" prefWidth="260" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+  <Label text="Urgencia (molecular)" GridPane.rowIndex="11"/><ComboBox fx:id="cbUrgencia" prefWidth="260" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+  <Label text="Paciente" GridPane.rowIndex="12"/><ComboBox fx:id="cbPaciente" prefWidth="260" GridPane.rowIndex="12" GridPane.columnIndex="1"/>
+  <Label text="Paciente nuevo" GridPane.rowIndex="13"/><CheckBox fx:id="chkNuevo" prefWidth="260" GridPane.rowIndex="13" GridPane.columnIndex="1"/>
+  <Label text="RUT" GridPane.rowIndex="14"/><TextField fx:id="txtRut" prefWidth="260" GridPane.rowIndex="14" GridPane.columnIndex="1"/>
+  <Label text="Nombre completo" GridPane.rowIndex="15"/><TextField fx:id="txtNombre" prefWidth="260" GridPane.rowIndex="15" GridPane.columnIndex="1"/>
+  <Label text="Nacimiento" GridPane.rowIndex="16"/><DatePicker fx:id="dpNacimiento" prefWidth="260" GridPane.rowIndex="16" GridPane.columnIndex="1"/>
+  <Label text="Teléfono" GridPane.rowIndex="17"/><TextField fx:id="txtTelefono" prefWidth="260" GridPane.rowIndex="17" GridPane.columnIndex="1"/>
+ </GridPane>
+ <Label fx:id="lblError" styleClass="error" wrapText="true" maxWidth="420"/>
+ <HBox spacing="8"><Button text="Guardar" onAction="#onGuardar" defaultButton="true"/><Button text="Cancelar" onAction="#onCerrar" cancelButton="true"/></HBox>
+</VBox>
